@@ -27,7 +27,7 @@
     "yarn": "^0.27.5"
   },
   "scripts": {
-    "start": "cd server && coffee NinjaServer.coffee",
+    "start": "node init && cd server && coffee NinjaServer.coffee",
     "docs": "codo",
     "gen": "cd server && coffee NinjaServer.coffee --gen"
   }
